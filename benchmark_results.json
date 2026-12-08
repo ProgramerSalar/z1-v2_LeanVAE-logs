@@ -1,0 +1,45 @@
+{
+  "total_clips": 200,
+  "input_range": "m05",
+  "models": {
+    "base": {
+      "ckpt_path": "PATH/LeanVAE-dim4.ckpt",
+      "clips": 200,
+      "psnr_mean": 100.0,
+      "psnr_std": 0.0,
+      "ssim_mean": 1.0,
+      "ssim_std": 0.0,
+      "lpips_mean": 0.0,
+      "lpips_std": 0.0,
+      "l1_mean": 0.0,
+      "ms_per_clip": 43.61861562356353,
+      "peak_vram_gb": 0.8647565841674805
+    },
+    "stage2_last": {
+      "ckpt_path": "../LeanVAE_ex/stage2_512_8gpu/tb_logs/version_4/checkpoints/last.ckpt",
+      "clips": 200,
+      "psnr_mean": 100.0,
+      "psnr_std": 0.0,
+      "ssim_mean": 1.0,
+      "ssim_std": 0.0,
+      "lpips_mean": 0.0,
+      "lpips_std": 0.0,
+      "l1_mean": 0.0,
+      "ms_per_clip": 40.333917271345854,
+      "peak_vram_gb": 0.8647565841674805
+    },
+    "stage2_best": {
+      "ckpt_path": "../LeanVAE_ex/stage2_512_8gpu/tb_logs/version_4/checkpoints/best-epoch01-step027223.ckpt",
+      "clips": 200,
+      "psnr_mean": 100.0,
+      "psnr_std": 0.0,
+      "ssim_mean": 1.0,
+      "ssim_std": 0.0,
+      "lpips_mean": 0.0,
+      "lpips_std": 0.0,
+      "l1_mean": 0.0,
+      "ms_per_clip": 40.306972339749336,
+      "peak_vram_gb": 0.8647565841674805
+    }
+  }
+}
