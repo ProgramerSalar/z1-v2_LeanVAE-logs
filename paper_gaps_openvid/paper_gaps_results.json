@@ -1,0 +1,142 @@
+{
+  "total_clips": 512,
+  "input_range": "m05",
+  "models": {
+    "base": {
+      "ckpt_path": "PATH/LeanVAE-dim4.ckpt",
+      "clips": 512,
+      "psnr_mean": 25.34531555324793,
+      "psnr_std": 4.123237527796207,
+      "ssim_mean": 0.7502958751283586,
+      "ssim_std": 0.10698623809703756,
+      "lpips_mean": 0.1752734401525231,
+      "lpips_std": 0.04758485747952443,
+      "l1_mean": 0.039154887383119785,
+      "tl1_mean": 0.022093104640589445,
+      "rfvd": 46.01652205168416,
+      "ms_per_clip": 49.65870697051287,
+      "peak_vram_gb": 1.1333937644958496,
+      "latent_mean_per_ch": [
+        0.6661,
+        -0.05935,
+        -0.05166,
+        0.0068
+      ],
+      "latent_std_per_ch": [
+        1.31601,
+        1.43769,
+        1.25333,
+        1.2942
+      ],
+      "latent_global_std": 1.36158,
+      "recommended_dit_scaling_factor": 0.73444
+    },
+    "ep0_13k": {
+      "ckpt_path": "../LeanVAE_ex/stage2_512_8gpu/tb_logs/version_2/checkpoints/best-epoch00-step013111.ckpt",
+      "clips": 512,
+      "psnr_mean": 26.122888915240765,
+      "psnr_std": 4.066936223974097,
+      "ssim_mean": 0.7677581162424758,
+      "ssim_std": 0.10411081720275964,
+      "lpips_mean": 0.15586764466570457,
+      "lpips_std": 0.046051311730034114,
+      "l1_mean": 0.0357732062057039,
+      "tl1_mean": 0.018605641824706254,
+      "rfvd": 70.82267143716895,
+      "ms_per_clip": 48.1313256546855,
+      "peak_vram_gb": 1.1333937644958496,
+      "latent_mean_per_ch": [
+        0.47349,
+        -0.03224,
+        -0.0665,
+        -0.0397
+      ],
+      "latent_std_per_ch": [
+        1.27095,
+        1.34851,
+        1.24831,
+        1.28402
+      ],
+      "latent_global_std": 1.30805,
+      "recommended_dit_scaling_factor": 0.7645
+    },
+    "ep1_15k": {
+      "ckpt_path": "../LeanVAE_ex/stage2_512_8gpu/tb_logs/version_2/checkpoints/best-epoch01-step015001.ckpt",
+      "clips": 512,
+      "psnr_mean": 26.13174006342888,
+      "psnr_std": 4.048697567560903,
+      "ssim_mean": 0.7685876542236656,
+      "ssim_std": 0.10363276652610139,
+      "lpips_mean": 0.15579818178957794,
+      "lpips_std": 0.045944130075296415,
+      "l1_mean": 0.035692300776645425,
+      "tl1_mean": 0.01857712906303277,
+      "rfvd": 70.39360448453337,
+      "ms_per_clip": 48.12585525214672,
+      "peak_vram_gb": 1.1333937644958496,
+      "latent_mean_per_ch": [
+        0.46004,
+        -0.02115,
+        -0.06579,
+        -0.03786
+      ],
+      "latent_std_per_ch": [
+        1.26774,
+        1.34656,
+        1.24532,
+        1.27919
+      ],
+      "latent_global_std": 1.30358,
+      "recommended_dit_scaling_factor": 0.76712
+    },
+    "stage2_27k": {
+      "ckpt_path": "../LeanVAE_ex/stage2_512_8gpu/tb_logs/version_4/checkpoints/last.ckpt",
+      "clips": 512,
+      "psnr_mean": 26.142019916325808,
+      "psnr_std": 4.044989997175251,
+      "ssim_mean": 0.7690034334082156,
+      "ssim_std": 0.103548968925329,
+      "lpips_mean": 0.15490885121835163,
+      "lpips_std": 0.04553367603691645,
+      "l1_mean": 0.035644185869387,
+      "tl1_mean": 0.01855666871415451,
+      "rfvd": 72.46997541828799,
+      "ms_per_clip": 48.13256887719035,
+      "peak_vram_gb": 1.1333937644958496,
+      "latent_mean_per_ch": [
+        0.43442,
+        -0.01275,
+        -0.06742,
+        -0.04231
+      ],
+      "latent_std_per_ch": [
+        1.25111,
+        1.31646,
+        1.23951,
+        1.26957
+      ],
+      "latent_global_std": 1.28622,
+      "recommended_dit_scaling_factor": 0.77747
+    }
+  },
+  "latent_drift": {
+    "ep0_13k": {
+      "token_cosine_sim": 0.9367675581015646,
+      "relative_l2_shift": 0.3233809844823554,
+      "mean_abs_diff": 0.22411264723632485,
+      "channel_sym_kl": 0.004351824406774604
+    },
+    "ep1_15k": {
+      "token_cosine_sim": 0.9359315512701869,
+      "relative_l2_shift": 0.32385054929181933,
+      "mean_abs_diff": 0.22912830777931958,
+      "channel_sym_kl": 0.004911654168389443
+    },
+    "stage2_27k": {
+      "token_cosine_sim": 0.9310177436564118,
+      "relative_l2_shift": 0.33184415998402983,
+      "mean_abs_diff": 0.2481571901589632,
+      "channel_sym_kl": 0.0071354330786175535
+    }
+  }
+}

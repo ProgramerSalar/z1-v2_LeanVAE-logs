@@ -1,0 +1,66 @@
+{
+  "256x17": {
+    "base": {
+      "clips": 32,
+      "psnr_mean": 25.817717969417572,
+      "ssim_mean": 0.7760437577962875,
+      "lpips_mean": 0.1475519355153665,
+      "tl1_mean": 0.01834456919459626,
+      "ms_per_clip": 16.83326173693903,
+      "peak_vram_gb": 1.4275822639465332,
+      "skips": {
+        "too_short": 0,
+        "too_small": 0,
+        "missing": 0,
+        "decode_err": 0
+      }
+    },
+    "stage2_27k": {
+      "clips": 32,
+      "psnr_mean": 26.46501487493515,
+      "ssim_mean": 0.7948005814105272,
+      "lpips_mean": 0.13014893932268023,
+      "tl1_mean": 0.015138311355258338,
+      "ms_per_clip": 16.25032098062577,
+      "peak_vram_gb": 1.4275822639465332,
+      "skips": {
+        "too_short": 0,
+        "too_small": 0,
+        "missing": 0,
+        "decode_err": 0
+      }
+    }
+  },
+  "512x17": {
+    "base": {
+      "clips": 32,
+      "psnr_mean": 27.61145555973053,
+      "ssim_mean": 0.7981178406625986,
+      "lpips_mean": 0.14607151970267296,
+      "tl1_mean": 0.01764743434614502,
+      "ms_per_clip": 48.59296959494391,
+      "peak_vram_gb": 4.633141040802002,
+      "skips": {
+        "too_short": 0,
+        "too_small": 0,
+        "missing": 0,
+        "decode_err": 0
+      }
+    },
+    "stage2_27k": {
+      "clips": 32,
+      "psnr_mean": 28.310648918151855,
+      "ssim_mean": 0.8141593337059021,
+      "lpips_mean": 0.12895558413583785,
+      "tl1_mean": 0.014812972040090244,
+      "ms_per_clip": 48.38634991357404,
+      "peak_vram_gb": 4.633141040802002,
+      "skips": {
+        "too_short": 0,
+        "too_small": 0,
+        "missing": 0,
+        "decode_err": 0
+      }
+    }
+  }
+}
